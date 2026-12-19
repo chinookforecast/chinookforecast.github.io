@@ -457,7 +457,7 @@ footer a.gh:hover { background: rgba(255,255,255,.08); }
 
 </style>
 <!--MULTIPAGE-->
-<link rel="canonical" href="https://chinookforecast.github.io/journey.html"><meta property="og:url" content="https://chinookforecast.github.io/journey.html"><meta property="og:image" content="https://chinookforecast.github.io/tomorrow.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="Alberta power price — tomorrow" href="https://chinookforecast.github.io/feed.xml"><style>#home, #tomorrow, #problem, #story, #data, #sizer, #matters, #live, #methods, #markets, #lab { display: none !important; } .hero, .stats-band { display: none !important; } main { padding-top: 8px; }</style>
+<link rel="canonical" href="https://chinookforecast.github.io/journey.html"><meta property="og:url" content="https://chinookforecast.github.io/journey.html"><meta property="og:image" content="https://chinookforecast.github.io/tomorrow.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="Alberta power price — tomorrow" href="https://chinookforecast.github.io/feed.xml"><style>main { padding-top: 8px; }</style>
 </head>
 <body data-page="journey">
 <script>if (!/[?&]static\b/.test(location.search)) document.documentElement.classList.add("js");</script>
@@ -495,120 +495,27 @@ footer a.gh:hover { background: rgba(255,255,255,.08); }
     <a href="https://github.com/wangyn202302-dev/alberta-battery">GitHub ↗</a></div>
 </aside>
 
-<div class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-text">
-      <span class="kicker"><span class="dot"></span><span data-i18n="hero_kicker"></span></span>
-      <h1 data-i18n="hero_title"></h1>
-      <p class="sub" data-i18n="hero_sub"></p>
-      <div class="ctas">
-        <a class="btn primary" href="data.html"><span data-i18n="cta1"></span><span class="arr">→</span></a>
-        <a class="btn ghost" href="journey.html"><span data-i18n="cta2"></span><span class="arr">↓</span></a>
-      </div>
-    </div>
-    <div class="viz">
-      <canvas id="heroCanvas" aria-hidden="true"></canvas>
-      <div class="cap" id="heroCap"></div>
-    </div>
-  </div>
-  <div class="scroll-cue" aria-hidden="true"></div>
-</div>
 
-<div class="stats-band" id="statsBand">
-  <div class="wrap">
-    <div class="stats-grid" id="bigStats"></div>
-    <p class="note" data-i18n="kpi_note"></p>
-  </div>
-</div>
+
+
 
 <div class="crumb"><div class="wrap"><a href="index.html" data-i18n="home"></a><span>›</span><span data-i18n="nav3"></span></div></div>
 <main>
-<section id="home"><div class="wrap"><div class="reveal"><h2 data-i18n="hp_t"></h2><p class="prose" data-i18n="hp_s"></p></div><div id="tmTeaser"></div><div class="hp-grid"><a class="hp-card" href="story.html" data-i="0"><span class="n">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="16" height="11" rx="2.5"/><path d="M21 10.5v4"/><path d="M11.5 9l-2.5 3.5h3l-1 3"/></svg></span><span class="tx"><b data-i18n="nav1"></b><small data-i18n="dn1"></small></span></a><a class="hp-card" href="data.html" data-i="2"><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 3 7-8"/><path d="M15 7h4v4"/></svg></span><span class="tx"><b data-i18n="nav2"></b><small data-i18n="dn3"></small></span></a><a class="hp-card" href="sizer.html" data-i="3"><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h14"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></span><span class="tx"><b data-i18n="nav_sizer"></b><small data-i18n="dn4"></small></span></a><a class="hp-card" href="journey.html" data-i="4"><span class="n">05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h4v-5h4V9h4V5h4"/></svg></span><span class="tx"><b data-i18n="nav3"></b><small data-i18n="dn5"></small></span></a><a class="hp-card" href="matters.html" data-i="5"><span class="n">06</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h11a3 3 0 10-3-3"/><path d="M3 14h15a3 3 0 11-3 3"/><path d="M5 19h6"/></svg></span><span class="tx"><b data-i18n="nav4"></b><small data-i18n="dn6"></small></span></a><a class="hp-card" href="live.html" data-i="6"><span class="n">07</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.2"/><path d="M7.5 7.5a6.4 6.4 0 000 9M16.5 7.5a6.4 6.4 0 010 9M4.6 4.6a10.5 10.5 0 000 14.8M19.4 4.6a10.5 10.5 0 010 14.8"/></svg></span><span class="tx"><b data-i18n="nav5"></b><small data-i18n="dn7"></small></span></a><a class="hp-card" href="methods.html" data-i="7"><span class="n">08</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-3 7.5-7 9-4-1.5-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="tx"><b data-i18n="nav6"></b><small data-i18n="dn8"></small></span></a><a class="hp-card" href="markets.html" data-i="8"><span class="n">09</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="tx"><b data-i18n="nav_mk"></b><small data-i18n="dn_mk"></small></span></a><a class="hp-card" href="lab.html" data-i="9"><span class="n">10</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 001.3 2h12.4a1.5 1.5 0 001.3-2L14 9V3"/><path d="M7 15h10"/></svg></span><span class="tx"><b data-i18n="nav_lab"></b><small data-i18n="dn9"></small></span></a></div></div></section>
+
 
 <!-- 0 tomorrow -->
-<section id="tomorrow"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">★</span><span data-i18n="nav_tm"></span></span>
-  <h2 data-i18n="h_tm"></h2>
-  <div class="prose" data-i18n="tm_p"></div></div>
-  <div id="tomorrowMod"></div>
-</div></section>
+
 <!-- 1 -->
-<section id="problem"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">01</span><span data-i18n="nav1"></span></span>
-  <h2 data-i18n="h_s1"></h2>
-  <p class="lede" data-i18n="lead"></p></div>
-  <div class="split">
-    <div class="prose reveal" data-i18n="s1_p"></div>
-    <div class="card lp-card reveal" style="--d:.1s">
-      <div class="lab" data-i18n="lp_lab"></div>
-      <div class="lp" id="lpTex"></div>
-      <dl class="vars" id="lpVars"></dl>
-    </div>
-  </div>
-  <div class="prose reveal" data-i18n="s1_p2"></div>
-  <div class="mathbox reveal" data-math="problem" data-no="1"></div>
-</div></section>
+
 
 <!-- 1b: scrollytelling -->
-<section id="story" class="alt"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">02</span><span data-i18n="nav_story"></span></span>
-  <h2 data-i18n="h_story"></h2>
-  <p class="lede" data-i18n="story_lede"></p></div>
-  <div id="storyBox"></div>
-  <div class="mathbox reveal" data-math="story" data-no="2"></div>
-</div></section>
+
 
 <!-- 2 -->
-<section id="data"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">03</span><span data-i18n="nav2"></span></span>
-  <h2 data-i18n="h_s2"></h2>
-  <div class="prose" data-i18n="s2_p"></div></div>
-  <div class="card reveal">
-    <div class="controls">
-      <span class="date">
-        <button type="button" id="prevDay" aria-label="previous day">◀</button>
-        <input type="date" id="datePick" aria-label="date">
-        <button type="button" id="nextDay" aria-label="next day">▶</button>
-      </span>
-      <span class="q" data-i18n="quick"></span>
-      <button type="button" data-pick="top" data-i18n="pick_top"></button>
-      <button type="button" data-pick="2026-08-26" data-i18n="pick_0826"></button>
-      <button type="button" data-pick="2025-12-21" data-i18n="pick_1221"></button>
-      <button type="button" data-pick="worst" data-i18n="pick_worst"></button>
-      <button type="button" data-pick="last" data-i18n="pick_last"></button>
-      <button type="button" data-pick="random" data-i18n="pick_random"></button>
-    </div>
-    <div class="stats" id="dayStats"></div>
-    <div class="small muted" id="dayNote"></div>
-    <h3 data-i18n="c_price"></h3>
-    <div class="legend" id="lgPrice"></div>
-    <div class="chart h260"><canvas id="cPrice" role="img"></canvas></div>
-    <h3 data-i18n="c_power"></h3>
-    <div class="legend" id="lgPower"></div>
-    <div class="chart h220"><canvas id="cPower" role="img"></canvas></div>
-    <h3 data-i18n="c_soc"></h3>
-    <div class="legend" id="lgSoc"></div>
-    <div class="chart h220"><canvas id="cSoc" role="img"></canvas></div>
-    <details><summary data-i18n="tbl_show"></summary><div class="tablewrap" id="dayTable"></div></details>
-  </div>
-  <h3 class="reveal" data-i18n="c_month"></h3>
-  <div class="prose reveal" data-i18n="s2_month_p"></div>
-  <div class="card reveal">
-    <div class="legend" id="lgMonth"></div>
-    <div class="chart h300"><canvas id="cMonth" role="img"></canvas></div>
-    <details><summary data-i18n="tbl_show"></summary><div class="tablewrap" id="monthTable"></div></details>
-  </div>
-  <div class="mathbox reveal" data-math="data" data-no="3"></div>
-</div></section>
+
 
 <!-- 2b: sizer -->
-<section id="sizer" class="alt"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">04</span><span data-i18n="nav_sizer"></span></span>
-  <h2 data-i18n="h_sizer"></h2>
-  <p class="lede" data-i18n="sizer_lede"></p></div>
-  <div class="card sizer-card reveal" id="sizerBox"></div>
-  <div class="mathbox reveal" data-math="sizer" data-no="4"></div>
-</div></section>
+
 
 <!-- 3 -->
 <section id="journey"><div class="wrap">
@@ -629,78 +536,25 @@ footer a.gh:hover { background: rgba(255,255,255,.08); }
 </div></section>
 
 <!-- 4 -->
-<section id="matters" class="alt"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">06</span><span data-i18n="nav4"></span></span>
-  <h2 data-i18n="h_s4"></h2></div>
-  <h3 class="reveal" data-i18n="map_t"></h3>
-  <p class="prose reveal" data-i18n="map_p"></p>
-  <div class="mapwrap reveal">
-    <div class="mapbox" id="mapBox"></div>
-    <div>
-      <div class="sitecard" id="siteCard" aria-live="polite"></div>
-      <div class="mapleg" id="mapLeg"></div>
-    </div>
-  </div>
-  <h3 class="reveal" data-i18n="s4_fi_t"></h3>
-  <div class="prose reveal" id="s4FiP"></div>
-  <div class="card reveal">
-    <div class="legend" id="lgFi"></div>
-    <div class="chart h360"><canvas id="cFi" role="img"></canvas></div>
-  </div>
-  <h3 class="reveal" data-i18n="s4_sc_t"></h3>
-  <div class="prose reveal" id="s4ScP"></div>
-  <div class="card reveal">
-    <div class="legend" id="lgSc"></div>
-    <div class="chart h260"><canvas id="cSc" role="img"></canvas></div>
-  </div>
-  <h3 class="reveal" data-i18n="s4_dg_t"></h3>
-  <div class="prose reveal" data-i18n="s4_dg_p"></div>
-  <div class="card reveal">
-    <div class="chart h260"><canvas id="cDiag" role="img"></canvas></div>
-    <p class="small muted" data-i18n="s4_dg_note"></p>
-  </div>
-  <div class="mathbox reveal" data-math="matters" data-no="6"></div>
-</div></section>
+
 
 <!-- 5 -->
-<section id="live"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">07</span><span data-i18n="nav5"></span></span>
-  <h2 data-i18n="h_s5"></h2>
-  <div class="prose" data-i18n="s5_p"></div></div>
-  <div id="liveMod"></div>
-  <div class="mathbox reveal" data-math="live" data-no="7"></div>
-</div></section>
+
 
 <!-- 6 -->
-<section id="methods"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">08</span><span data-i18n="nav6"></span></span>
-  <h2 data-i18n="h_s6"></h2></div>
-  <div class="card reveal prose" data-i18n="s6_body"></div>
-  <div class="callout info reveal" id="checkBox"></div>
-  <div class="mathbox reveal" data-math="methods" data-no="8"></div>
-</div></section>
+
 <!-- 9 markets -->
-<section id="markets"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">09</span><span data-i18n="nav_mk"></span></span>
-  <h2 data-i18n="h_mk"></h2>
-  <div class="prose" data-i18n="mk_p"></div></div>
-  <div id="marketsMod"></div>
-</div></section>
+
 
 <!-- 9 -->
-<section id="lab" class="alt"><div class="wrap">
-  <div class="reveal"><span class="tag"><span class="ic">◆</span><span class="no">10</span><span data-i18n="nav_lab"></span></span>
-  <h2 data-i18n="h_lab"></h2>
-  <div class="prose" data-i18n="lab_p"></div></div>
-  <div id="mathlab"></div>
-</div></section>
+
 </main>
 <nav class="pg-nav"><div class="wrap"><a class="pg-prev" href="sizer.html"><small data-i18n="prev"></small><b data-i18n="nav_sizer"></b></a><a class="pg-next" href="matters.html"><small data-i18n="next"></small><b data-i18n="nav4"></b></a></div></nav>
 
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="8" width="21" height="16" rx="3.5" fill="none" stroke="#f5b528" stroke-width="2.4"/><rect x="25" y="13" width="3" height="6" rx="1" fill="#f5b528"/><path d="M15 10l-5 7h4l-1 5 5-7h-4z" fill="#22c3cf"/></svg><span data-i18n="brand"></span></a>
-    <span><span data-i18n="foot"></span> · <span data-i18n="built"></span> 2026-12-19 09:10 CST</span>
+    <span><span data-i18n="foot"></span> · <span data-i18n="built"></span> 2026-12-19 16:53 CST</span>
     <span class="spacer"></span>
     <a class="gh" href="https://github.com/wangyn202302-dev/alberta-battery"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
   </div>
@@ -1658,18 +1512,19 @@ function renderMatters() {
 // ------------------------------------------------------------------ interactive modules (site_modules/*.js)
 const MODS = { story: false, sizer: false, live: false, lab: false, mk: false, tm: false };
 function initModules() {
-  try { if (window.Story) { Story.init(document.getElementById("storyBox"), { lang, dataUrl: "data/story.json", ctaHref: "data.html" }); MODS.story = true; } }
+  try { if (document.getElementById("storyBox") && window.Story) { Story.init(document.getElementById("storyBox"), { lang, dataUrl: "data/story.json", ctaHref: "data.html" }); MODS.story = true; } }
   catch (e) { console.error("Story", e); }
-  try { if (window.Sizer && window.Chart) { Sizer.init(document.getElementById("sizerBox"), { lang, dataUrl: "data/sizer.json" }); MODS.sizer = true; } }
+  try { if (document.getElementById("sizerBox") && window.Sizer && window.Chart) { Sizer.init(document.getElementById("sizerBox"), { lang, dataUrl: "data/sizer.json" }); MODS.sizer = true; } }
   catch (e) { console.error("Sizer", e); }
-  try { if (window.Live) { Live.init(document.getElementById("liveMod"), { lang, dataUrl: "data/live.json" }); MODS.live = true; } }
+  try { if (document.getElementById("liveMod") && window.Live) { Live.init(document.getElementById("liveMod"), { lang, dataUrl: "data/live.json" }); MODS.live = true; } }
   catch (e) { console.error("Live", e); }
-  try { if (window.Tomorrow && window.Chart) { Tomorrow.init(document.getElementById("tomorrowMod"), { lang, dataUrl: "data/tomorrow.json" });
-    const tz = document.getElementById("tmTeaser"); if (tz) Tomorrow.teaser(tz, { lang, href: "tomorrow.html" }); MODS.tm = true; } }
+  try { if (window.Tomorrow && window.Chart) { const tm = document.getElementById("tomorrowMod");
+    if (tm) Tomorrow.init(tm, { lang, dataUrl: "data/tomorrow.json" });
+    const tz = document.getElementById("tmTeaser"); if (tz) Tomorrow.teaser(tz, { lang, href: "tomorrow.html" }); MODS.tm = !!(tm || tz); } }
   catch (e) { console.error("Tomorrow", e); }
-  try { if (window.Markets && window.Chart) { Markets.init(document.getElementById("marketsMod"), { lang, dataUrl: "data/markets.json" }); MODS.mk = true; } }
+  try { if (document.getElementById("marketsMod") && window.Markets && window.Chart) { Markets.init(document.getElementById("marketsMod"), { lang, dataUrl: "data/markets.json" }); MODS.mk = true; } }
   catch (e) { console.error("Markets", e); }
-  try { if (window.MathLab && window.Chart) { MathLab.init(document.getElementById("mathlab"), { lang, dataBase: "data/" }); MODS.lab = true; } }
+  try { if (document.getElementById("mathlab") && window.MathLab && window.Chart) { MathLab.init(document.getElementById("mathlab"), { lang, dataBase: "data/" }); MODS.lab = true; } }
   catch (e) { console.error("MathLab", e); }
 }
 function modulesLang() {
@@ -1748,9 +1603,11 @@ window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
 
 // ------------------------------------------------------------------ boot
+// each page only carries its own sections, so a renderer whose section is absent just skips
+function runSafe(fn) { try { fn(); } catch (e) { if (!(e instanceof TypeError)) console.error(fn.name, e); } }
 function renderAll() {
-  applyText(); renderLP(); renderStats(); renderHeroCap(); renderDay(); renderMonthly(); renderPhases(); renderJourney();
-  renderMap(); renderMatters(); renderCheck();
+  [applyText, renderLP, renderStats, renderHeroCap, renderDay, renderMonthly, renderPhases, renderJourney,
+   renderMap, renderMatters, renderCheck].forEach(runSafe);
   if (reduceMotion && hero.frame) hero.frame(9000);
 }
 function setLang(l) {
@@ -1769,28 +1626,31 @@ Promise.all([fetch("data/summary.json").then((r) => r.json()), fetch("data/days.
   .then(([s, d]) => {
     S = s; D = d; dayKeys = Object.keys(D).sort();
     const dp = document.getElementById("datePick");
-    dp.min = dayKeys[0]; dp.max = dayKeys[dayKeys.length - 1];
     curDay = D["2026-08-26"] ? "2026-08-26" : dayKeys[dayKeys.length - 1];
-    dp.value = curDay;
-    dp.addEventListener("change", () => dp.value && setDay(dp.value));
-    document.getElementById("prevDay").addEventListener("click", () => { const i = dayKeys.indexOf(curDay); if (i > 0) setDay(dayKeys[i - 1]); });
-    document.getElementById("nextDay").addEventListener("click", () => { const i = dayKeys.indexOf(curDay); if (i < dayKeys.length - 1) setDay(dayKeys[i + 1]); });
+    if (dp) {
+      dp.min = dayKeys[0]; dp.max = dayKeys[dayKeys.length - 1];
+      dp.value = curDay;
+      dp.addEventListener("change", () => dp.value && setDay(dp.value));
+      document.getElementById("prevDay").addEventListener("click", () => { const i = dayKeys.indexOf(curDay); if (i > 0) setDay(dayKeys[i - 1]); });
+      document.getElementById("nextDay").addEventListener("click", () => { const i = dayKeys.indexOf(curDay); if (i < dayKeys.length - 1) setDay(dayKeys[i + 1]); });
+    }
     document.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => setDay(pick(b.dataset.pick))));
     if (!window.Chart) throw new Error("Chart.js failed to load");
     Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
     renderAll();
-    startHero();
+    if (document.getElementById("top")) runSafe(startHero);
     if (/[?&]bottom\b/.test(location.search)) setTimeout(() => window.scrollTo({ top: 1e7, behavior: "instant" }), 300);   // screenshot helper
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
     window.matchMedia("(max-width: 639px)").addEventListener("change", renderAll);
-    let mapW = document.getElementById("mapBox").clientWidth, rt = 0;
-    window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => {
+    const mapBox = document.getElementById("mapBox");
+    let mapW = mapBox ? mapBox.clientWidth : 0, rt = 0;
+    if (mapBox) window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => {
       const w = document.getElementById("mapBox").clientWidth; if (Math.abs(w - mapW) > 40) { mapW = w; renderMap(); } }, 200); });
   })
   .catch((e) => {
     console.error(e);
     const m = document.createElement("p"); m.className = "err"; m.textContent = t("load_err") + " (" + e.message + ")";
-    document.querySelector(".hero-text").appendChild(m);
+    (document.querySelector(".hero-text") || document.querySelector("main")).appendChild(m);
   });
 </script>
 </body>
