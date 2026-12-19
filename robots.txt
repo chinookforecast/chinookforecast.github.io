@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chinookforecast.github.io/sitemap.xml
