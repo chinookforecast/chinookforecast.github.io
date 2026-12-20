@@ -11,6 +11,9 @@
 
   var T = {
     en: {
+      shT: 'Experiment: shadow strategies (not part of the record above)', shSub: 'Computed every night from the same frozen plans, written to their own file (shadow_ledger.csv), never used for the trades above. Only days from {d} count: the rules were fixed before those plans were frozen.',
+      shWait: 'No clean days yet: the first one is {d}. Earlier backtests (results/v8) are in-sample, so no conclusion yet.', shDays: 'clean days', shGap: 'vs champion',
+      sh_D_weather: 'Champion D_weather (live)', sh_calm_h4: 'Calm-day hurdle, 4 C$/MWh', sh_calm_h10: 'Calm-day hurdle, 10 C$/MWh', sh_intraday_ew: 'Intraday re-forecast (weighted errors)',
       title: 'Live forward test', running: 'Running since', starts: 'Starts', settled: 'days settled', missing: 'missing',
       updated: 'last updated', ab: 'Alberta time', ago: 'ago', justNow: 'just now', h: 'h', m: 'min', d: 'd',
       st_green: 'Live', st_amber: 'Degraded', st_red: 'Stale', st_idle: 'Warming up', st_sim: 'Replay', st_wait: 'Awaiting first settlement',
@@ -22,7 +25,7 @@
       whyF: 'p ≥ {t}: hand the day to the stochastic F18 policy (expected schedule shown).',
       fcPrice: 'Forecast price ($/MWh)', band: '10–90% scenarios', charge: 'Charge (buy)', discharge: 'Discharge (sell)',
       fcMax: 'Forecast peak', fcMean: 'Forecast mean', planVal: 'Plan value on forecast',
-      noPlanT: 'No plan frozen yet', noPlanP: 'The first plan freezes at 00:10 Alberta time on {d}. It is written once and never edited.',
+      noPlanT: 'No plan frozen yet', noPlanP: 'The first plan freezes around 23:30 Alberta time the night before {d}. It is written once and never edited.',
       kpiSub: 'Cumulative profit and capture (share of perfect-foresight profit) on settled days.',
       champ: 'Champion · D_weather', sw: 'Switch rule', fixed: 'Fixed clock', perfect: 'Perfect foresight', f18: 'F18 stochastic',
       capture: 'capture', perDay: '/day', loss: 'loss days',
@@ -37,12 +40,15 @@
       actual: 'Actual price', forecast: 'Forecast', noHourly: 'Hourly prices for this day are not available.',
       missingDay: 'missing', missingNote: 'no plan frozen before the day began',
       emptyCumT: 'First settlement on the night of {d}', emptyCumP: 'Each day is replayed against actual AESO pool prices the following night. Nothing is backfilled.',
-      s1: 'Plan freezes', s1d: '00:10 Alberta time, before the day starts', s2: 'Day trades on real prices', s2d: 'AESO pool price, hour by hour',
+      s1: 'Plan freezes', s1d: 'Around 23:30 Alberta time, before the day starts', s2: 'Day trades on real prices', s2d: 'AESO pool price, hour by hour',
       s3: 'Settlement', s3d: 'Replay the frozen plan, compare with perfect foresight', s4: 'Ten settled days', s4d: 'Bootstrap CI for switch − champion appears',
       emptyTable: 'Rows appear here after the first settlement.', loadErr: 'Could not load live data.',
       hr: 'Hour', mw: 'MW', price: '$/MWh'
     },
     zh: {
+      shT: '实验：影子策略（不计入上面的实盘记录）', shSub: '每晚用同一份冻结计划一起算，单独记在 shadow_ledger.csv，从不用于上面的交易。只算 {d} 起的日子：规则在这些计划冻结之前就定好了。',
+      shWait: '还没有干净的数据，第一天是 {d}。之前的回测（results/v8）都是样本内，现在还不能下结论。', shDays: '干净天数', shGap: '比冠军',
+      sh_D_weather: '冠军 D_weather（实盘）', sh_calm_h4: '平静日门槛 4 加元/MWh', sh_calm_h10: '平静日门槛 10 加元/MWh', sh_intraday_ew: '日内重新预测（加权误差）',
       title: '实盘前向测试', running: '开始于', starts: '将于', settled: '天已结算', missing: '天缺失',
       updated: '最后更新', ab: '阿尔伯塔时间', ago: '前', justNow: '刚刚', h: '小时', m: '分钟', d: '天',
       st_green: '运行中', st_amber: '部分异常', st_red: '已停更', st_idle: '准备中', st_sim: '回放', st_wait: '等待首次结算',
@@ -54,7 +60,7 @@
       whyF: 'p ≥ {t}：交给随机规划 F18（图中为期望计划）。',
       fcPrice: '预测电价（$/MWh）', band: '10–90% 情景', charge: '充电（买入）', discharge: '放电（卖出）',
       fcMax: '预测峰值', fcMean: '预测均价', planVal: '按预测估值',
-      noPlanT: '尚未冻结计划', noPlanP: '第一份计划将于 {d} 阿尔伯塔时间 00:10 冻结，写入后不再修改。',
+      noPlanT: '尚未冻结计划', noPlanP: '第一份计划将于 {d} 前一晚阿尔伯塔时间 23:30 左右冻结，写入后不再修改。',
       kpiSub: '已结算日的累计利润与捕获率（占完美预知利润的比例）。',
       champ: '冠军 · D_weather', sw: '切换规则', fixed: '固定时钟', perfect: '完美预知', f18: 'F18 随机规划',
       capture: '捕获率', perDay: '/天', loss: '亏损天数',
@@ -69,7 +75,7 @@
       actual: '实际电价', forecast: '预测', noHourly: '这一天没有逐小时电价数据。',
       missingDay: '缺失', missingNote: '当天开始前没有冻结计划',
       emptyCumT: '首次结算在 {d} 夜间', emptyCumP: '每一天都在次日夜间用 AESO 实际电价回放结算，不做任何补录。',
-      s1: '冻结计划', s1d: '阿尔伯塔时间 00:10，当天开始之前', s2: '按真实电价交易', s2d: 'AESO 逐小时池价',
+      s1: '冻结计划', s1d: '阿尔伯塔时间 23:30 左右，当天开始之前', s2: '按真实电价交易', s2d: 'AESO 逐小时池价',
       s3: '结算', s3d: '回放冻结的计划，与完美预知对比', s4: '满 10 个结算日', s4d: '显示切换 − 冠军的 bootstrap 置信区间',
       emptyTable: '首次结算后这里会出现记录。', loadErr: '无法加载实盘数据。',
       hr: '小时', mw: 'MW', price: '$/MWh'
@@ -527,6 +533,22 @@
     return card;
   }
 
+  function renderShadow(D) {
+    var S = D.shadow; if (!S) return null;
+    var card = h('div', { class: 'lv-card' });
+    card.innerHTML = '<h3 class="lv-h">' + t('shT') + '</h3><p class="lv-sub">' + t('shSub').replace('{d}', esc(S.first_oos)) + '</p>';
+    if (!S.n) { card.appendChild(h('div', { class: 'lv-empty' }, '<p>' + t('shWait').replace('{d}', esc(S.first_oos)) + '</p>')); return card; }
+    var rows = S.rows.map(function (r) {
+      var cap = r.capture == null ? '–' : (100 * r.capture).toFixed(1) + '%';
+      var gap = r.name === 'D_weather' || r.diff == null ? '' : (r.diff >= 0 ? '+' : '') + (100 * r.diff).toFixed(1) + ' pp';
+      return '<tr><td>' + esc(t('sh_' + r.name)) + '</td><td>' + cap + '</td><td>' + gap + '</td></tr>';
+    }).join('');
+    var tw = h('div', { class: 'lv-table-wrap' });
+    tw.innerHTML = '<table class="lv-table"><thead><tr><th>' + esc(S.n + ' ' + t('shDays')) + '</th><th>' + t('c_cap') + '</th><th>' + t('shGap') + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    card.appendChild(tw);
+    return card;
+  }
+
   // ------------------------------------------------------------------ render / API
   function render(inst) {
     inst.charts.forEach(function (c) { c.destroy(); }); inst.charts = []; inst.after = [];
@@ -538,6 +560,7 @@
     var top = h('div', { class: 'lv-top' }); top.appendChild(renderPlan(D, inst, P)); top.appendChild(renderKpis(D, P)); el.appendChild(top);
     var mid = h('div', { class: 'lv-mid' }); mid.appendChild(renderCum(D, inst, P)); mid.appendChild(renderCal(D)); el.appendChild(mid);
     el.appendChild(renderTable(D, inst, P));
+    var sh = renderShadow(D); if (sh) el.appendChild(sh);
     if (inst.after.length) loadChart().then(function (Chart) {
       Chart.defaults.font.family = getComputedStyle(el).fontFamily;
       inst.after.forEach(function (f) { try { f(Chart); } catch (e) { console.error('[Live]', e); } });
